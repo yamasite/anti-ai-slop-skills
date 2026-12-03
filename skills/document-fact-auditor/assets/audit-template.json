@@ -1,0 +1,97 @@
+{
+  "schema_version": "document-evidence-audit/v1",
+  "document": "文档路径或稳定文档标识",
+  "document_sha256": "64位小写十六进制字符",
+  "generated_at": "2026-01-01T00:00:00Z",
+  "authorization": {
+    "scope": [],
+    "identity": "未知",
+    "time_range": {
+      "start": "未知",
+      "end": "未知"
+    },
+    "limits": [],
+    "coverage_notes": []
+  },
+  "sources": [
+    {
+      "source_id": "SRC-20260101-001",
+      "kind": "code",
+      "authority": "supporting",
+      "authority_basis": "说明为什么该来源能够支持所列陈述。",
+      "locator": "仓库@提交:文件路径:L1-L10",
+      "version": "commit:完整提交哈希",
+      "observed_at": "2026-01-01T00:00:00Z",
+      "excerpt": "简短且准确的原文摘录。",
+      "supports": [
+        "原文摘录能够直接证明的、范围明确的陈述。"
+      ],
+      "limitations": [
+        "尚未观察运行时行为。"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-20260101-001",
+      "location": "标题 > 第 1 段",
+      "text": "文档中的一条原子断言。",
+      "claim_type": "fact",
+      "criticality": "major",
+      "verdict": "directly_supported",
+      "source_ids": [
+        "SRC-20260101-001"
+      ],
+      "evidence_relationships": [
+        {
+          "source_id": "SRC-20260101-001",
+          "relationship": "direct",
+          "reason": "原文摘录在相同范围内直接陈述了该断言。"
+        }
+      ],
+      "premises": [],
+      "inference": "",
+      "disclosure_location": "",
+      "contradiction_source_ids": [],
+      "recommended_action": "无需处理",
+      "suggested_rewrite": ""
+    }
+  ],
+  "summary": {
+    "total_claims": 1,
+    "verdict_counts": {
+      "directly_supported": 1,
+      "scoped_support": 0,
+      "disclosed_inference": 0,
+      "unsupported_inference": 0,
+      "contradicted": 0,
+      "unverifiable": 0
+    },
+    "disclosed_inference_ids": [],
+    "unsupported_inference_ids": [],
+    "contradicted_ids": [],
+    "unverifiable_ids": []
+  },
+  "gate": {
+    "status": "passed",
+    "checks": [
+      {
+        "name": "claim_coverage",
+        "status": "passed",
+        "detail": "所有实质性断言均已审计。"
+      },
+      {
+        "name": "evidence_traceability",
+        "status": "passed",
+        "detail": "所有支持性来源均包含精确元数据。"
+      },
+      {
+        "name": "unsupported_content",
+        "status": "passed",
+        "detail": "不存在无依据、冲突或无法核验的断言。"
+      }
+    ],
+    "completion_allowed": true,
+    "reason": "所有门禁要求均已通过。"
+  }
+}

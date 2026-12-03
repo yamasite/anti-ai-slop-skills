@@ -1,0 +1,66 @@
+{
+  "schema_version": "document-evidence-audit/v1",
+  "document": "tests/fixtures/sample-document.md",
+  "document_sha256": "e5ba38add90fb94b2d263ca8628646fa1c1451023ae3bb6ad0a88d5d1b7a8d38",
+  "generated_at": "2026-10-16T09:00:00Z",
+  "authorization": {
+    "scope": [],
+    "identity": "本地只读身份",
+    "time_range": {
+      "start": "未知",
+      "end": "未知"
+    },
+    "limits": [],
+    "coverage_notes": [
+      "没有来源能够支持该超时数值。"
+    ]
+  },
+  "sources": [],
+  "claims": [
+    {
+      "claim_id": "CLM-20261016-001",
+      "location": "示例 > 第 1 段",
+      "text": "配置将请求超时时间设置为 30 秒。",
+      "claim_type": "fact",
+      "criticality": "major",
+      "verdict": "unsupported_inference",
+      "source_ids": [],
+      "evidence_relationships": [],
+      "premises": [],
+      "inference": "",
+      "disclosure_location": "",
+      "contradiction_source_ids": [],
+      "recommended_action": "查找带版本的配置来源，或将该数值标记为待确认。",
+      "suggested_rewrite": "请求超时时间为 [待确认]。"
+    }
+  ],
+  "summary": {
+    "total_claims": 1,
+    "verdict_counts": {
+      "directly_supported": 0,
+      "scoped_support": 0,
+      "disclosed_inference": 0,
+      "unsupported_inference": 1,
+      "contradicted": 0,
+      "unverifiable": 0
+    },
+    "disclosed_inference_ids": [],
+    "unsupported_inference_ids": [
+      "CLM-20261016-001"
+    ],
+    "contradicted_ids": [],
+    "unverifiable_ids": []
+  },
+  "gate": {
+    "status": "failed",
+    "checks": [
+      {
+        "name": "unsupported_content",
+        "status": "failed",
+        "detail": "超时数值没有支持来源。"
+      }
+    ],
+    "completion_allowed": false,
+    "reason": "仍有一条无依据的事实性断言。"
+  }
+}

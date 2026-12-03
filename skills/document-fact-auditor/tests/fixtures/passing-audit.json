@@ -1,0 +1,94 @@
+{
+  "schema_version": "document-evidence-audit/v1",
+  "document": "tests/fixtures/sample-document.md",
+  "document_sha256": "e5ba38add90fb94b2d263ca8628646fa1c1451023ae3bb6ad0a88d5d1b7a8d38",
+  "generated_at": "2026-10-16T09:00:00Z",
+  "authorization": {
+    "scope": [
+      "仓库在提交 abc123 时的内容"
+    ],
+    "identity": "本地只读身份",
+    "time_range": {
+      "start": "2026-10-16T08:00:00Z",
+      "end": "2026-10-16T09:00:00Z"
+    },
+    "limits": [],
+    "coverage_notes": []
+  },
+  "sources": [
+    {
+      "source_id": "SRC-20261016-001",
+      "kind": "code",
+      "authority": "authoritative",
+      "authority_basis": "该配置文件定义了所检查修订版本中的超时时间。",
+      "locator": "repo@abc123:config/service.json:L4",
+      "version": "commit:abc123",
+      "observed_at": "2026-10-16T08:55:00Z",
+      "excerpt": "\"request_timeout_seconds\": 30",
+      "supports": [
+        "所检查的配置将请求超时时间设置为 30 秒。"
+      ],
+      "limitations": [
+        "尚未检查运行时覆盖配置。"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-20261016-001",
+      "location": "示例 > 第 1 段",
+      "text": "配置将请求超时时间设置为 30 秒。",
+      "claim_type": "fact",
+      "criticality": "major",
+      "verdict": "directly_supported",
+      "source_ids": [
+        "SRC-20261016-001"
+      ],
+      "evidence_relationships": [
+        {
+          "source_id": "SRC-20261016-001",
+          "relationship": "direct",
+          "reason": "来源在相同配置范围内直接给出了同一数值。"
+        }
+      ],
+      "premises": [],
+      "inference": "",
+      "disclosure_location": "",
+      "contradiction_source_ids": [],
+      "recommended_action": "无需处理",
+      "suggested_rewrite": ""
+    }
+  ],
+  "summary": {
+    "total_claims": 1,
+    "verdict_counts": {
+      "directly_supported": 1,
+      "scoped_support": 0,
+      "disclosed_inference": 0,
+      "unsupported_inference": 0,
+      "contradicted": 0,
+      "unverifiable": 0
+    },
+    "disclosed_inference_ids": [],
+    "unsupported_inference_ids": [],
+    "contradicted_ids": [],
+    "unverifiable_ids": []
+  },
+  "gate": {
+    "status": "passed",
+    "checks": [
+      {
+        "name": "claim_coverage",
+        "status": "passed",
+        "detail": "文档中唯一的实质性断言已经完成审计。"
+      },
+      {
+        "name": "evidence_traceability",
+        "status": "passed",
+        "detail": "支持性来源包含修订版本、定位、原文摘录和适用范围。"
+      }
+    ],
+    "completion_allowed": true,
+    "reason": "所有已审计断言均有证据支持。"
+  }
+}
