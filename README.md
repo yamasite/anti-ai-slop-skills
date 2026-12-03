@@ -7,6 +7,7 @@
 | 技能 | 用途 |
 | --- | --- |
 | [anti-fluff-writing](skills/anti-fluff-writing/SKILL.md) | 写中文长文时删掉铺垫、重复总结和填充结构。 |
+| [anti-fragmentation](skills/anti-fragmentation/SKILL.md) | 合并被拆碎的信息，将共性约束上提到共同层级，减少表格过度拆列和叙述条目化。 |
 | [de-ai-voice](skills/de-ai-voice/SKILL.md) | 按用途与受众改写中文、英文、日文，先处理信息与证据，再清理模板语气。 |
 | [document-fact-auditor](skills/document-fact-auditor/SKILL.md) | 逐条核查文档断言，生成事实审计 JSON，并用脚本检查审计产物。 |
 | [one-line-reply](skills/one-line-reply/SKILL.md) | 对话回复先给结论与行动，减少铺垫、防御性措辞和不必要的免责。 |
@@ -40,6 +41,6 @@ git clone https://github.com/yamasite/anti-ai-slop-skills.git
 
 ## 内容范围
 
-本仓库收录 7 个技能，包含技能入口、参考资料、事实审计模板、校验脚本与测试样例。技能文件保留导入时的内容，打包时过滤 macOS 的 `__MACOSX`、`._*` 和 `.DS_Store` 附带文件。
+本仓库收录 8 个技能，包含技能入口、参考资料、事实审计模板、校验脚本与测试样例。技能文件保留导入时的内容，打包时过滤 macOS 的 `__MACOSX`、`._*` 和 `.DS_Store` 附带文件。
 
 这些技能用于改善表达和核查内容。`de-ai-voice` 明确禁止根据文风判定作者身份或输出 AI 检测评分。
